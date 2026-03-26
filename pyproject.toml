@@ -1,0 +1,21 @@
+[project]
+name = "agent-streaming-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.18.4",
+    "duckduckgo-search>=8.1.1",
+    "fastapi>=0.135.2",
+    "greenlet>=3.3.2",
+    "openai-agents[litellm,sqlalchemy]>=0.12.2",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+    "ruff>=0.15.6",
+    "scalar-fastapi>=1.8.1",
+    "sqlmodel>=0.0.37",
+    "tavily>=1.1.0",
+]
+
